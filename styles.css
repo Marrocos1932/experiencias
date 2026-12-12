@@ -1,0 +1,332 @@
+
+
+.qm-root {
+  --cream: #F2EDE3;      /* Alabastro */
+  --cream-2: #C7B59E;    /* Areia */
+  --ink: #1B1B1B;/* Eerie Black */
+  --ink-soft: #3D4A56;   /* Azul Xisto */
+  --rust: #6B0F1A;       /* Deep Berry */
+  --schist: #3D4A56;     /* Azul Xisto */
+  --line: #C7B59E;       /* Areia */
+  --gold: #B8863B;       /* Goldenrod */
+  --pine: #2E3A2E;       /* Pine Tree */
+  font-family: 'Montserrat', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+}
+.qm-root * { box-sizing: border-box; }
+.qm-root h1, .qm-root h2, .qm-root h3 {
+  font-family: 'Cormorant Garamond', serif;
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+.qm-root .italic { font-style: italic; font-weight: 500; }
+.qm-root button { font-family: inherit; cursor: pointer; }
+.qm-root a { color: inherit; }
+
+/* NAV */
+.qm-nav {
+  position: sticky; top: 0; z-index: 30;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px;
+  background: rgba(246,241,230,0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.qm-wordmark { font-family: 'Cormorant Garamond', serif; font-size: 19px; letter-spacing: 0.3px; }
+.qm-nav-right { display: flex; align-items: center; gap: 14px; }
+.qm-lang-switch { display: flex; gap: 4px; }
+.qm-lang-btn {
+  background: transparent; border: 1px solid var(--line); color: var(--schist);
+  font-size: 11px; letter-spacing: 0.5px; padding: 5px 8px;
+}
+.qm-lang-btn.active { background: var(--ink); color: var(--cream); border-color: var(--ink); }
+.qm-nav-cta {
+  background: var(--ink); color: var(--cream);
+  border: none; padding: 10px 18px; font-size: 12.5px;
+  letter-spacing: 1.2px; text-transform: uppercase;
+}
+
+/* HERO */
+.qm-hero {
+  position: relative; overflow: hidden;
+  min-height: 78vh;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 40px 20px 56px;
+  color: var(--cream);
+}
+.qm-hero-bg {
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, var(--pine) 0%, #4A5A46 45%, var(--gold) 100%);
+}
+.qm-hero-bg svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.qm-hero-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(27,27,27,0.15) 0%, rgba(27,27,27,0.68) 100%); }
+.qm-hero-content { position: relative; z-index: 2; max-width: 640px; }
+.qm-eyebrow {
+  text-transform: uppercase; letter-spacing: 2px; font-size: 12px;
+  font-weight: 600; margin-bottom: 18px; opacity: 0.92;
+}
+.qm-hero h1 { font-size: 42px; line-height: 1.08; color: var(--cream); }
+.qm-hero p.lead { margin-top: 18px; font-size: 16.5px; max-width: 480px; color: var(--cream-2); }
+.qm-hero-actions { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--cream); color: var(--ink); border: none;
+  padding: 14px 24px; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase;
+  font-weight: 600;
+}
+.btn-ghost {
+  background: transparent; color: var(--cream); border: 1px solid rgba(242,237,227,0.55);
+  padding: 14px 24px; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase;
+}
+
+/* SECTION shell */
+.qm-section { padding: 64px 20px; max-width: 980px; margin: 0 auto; }
+.qm-section-eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--rust); font-weight: 600; margin-bottom: 14px; }
+.qm-section h2 { font-size: 30px; line-height: 1.15; }
+
+/* ABOUT */
+.qm-about-grid { display: grid; grid-template-columns: 1fr; gap: 32px; margin-top: 28px; }
+.qm-about-copy p { color: var(--ink-soft); font-size: 15.5px; margin: 0 0 14px; }
+.qm-stats { display: grid; grid-template-columns: repeat(2,1fr); gap: 22px; margin-top: 22px; border-top: 1px solid var(--line); padding-top: 22px; }
+.qm-stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--schist); margin-bottom: 6px; }
+.qm-stat-value { font-family: 'Cormorant Garamond', serif; font-size: 20px; }
+
+/* PHOTO SLOTS */
+.photo-slot {
+  background: repeating-linear-gradient(135deg, var(--cream-2), var(--cream-2) 10px, #E6DCC4 10px, #E6DCC4 11px);
+  border: 1.5px dashed #C9BB98;
+  min-height: 220px; display: flex; align-items: center; justify-content: center;
+}
+.photo-slot { object-fit: cover; width: 100%; }
+.photo-slot.tall { min-height: 340px; }
+img.photo-slot { display: block; }
+.photo-slot-inner { text-align: center; color: var(--schist); }
+.photo-slot-icon { display: block; font-size: 22px; margin-bottom: 6px; opacity: 0.6; }
+.photo-slot-label { font-size: 12px; letter-spacing: 0.4px; }
+
+/* EXPERIENCES */
+.qm-exp-list { margin-top: 30px; display: flex; flex-direction: column; gap: 0; }
+.qm-exp-card { padding: 30px 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr; gap: 20px; }
+.qm-exp-card:last-child { border-bottom: 1px solid var(--line); }
+.qm-exp-head { display: flex; align-items: flex-start; gap: 14px; }
+.marker { color: var(--rust); flex-shrink: 0; }
+.marker.active { color: var(--gold); }
+.qm-exp-title-wrap { flex: 1; }
+.qm-exp-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.qm-exp-title-wrap h3 { font-size: 22px; }
+.qm-exp-meta { font-size: 12.5px; color: var(--schist); white-space: nowrap; }
+.qm-exp-tag { font-family: 'Montserrat', sans-serif; font-weight: 600; color: var(--rust); font-size: 13.5px; letter-spacing: 0.3px; margin-top: 4px; }
+.qm-exp-desc { color: var(--ink-soft); font-size: 14.5px; margin-top: 10px; }
+.qm-exp-price-row { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; flex-wrap: wrap; gap: 12px; }
+.qm-exp-price { font-size: 12.5px; color: var(--schist); text-transform: uppercase; letter-spacing: 0.8px; }
+.qm-exp-price b { color: var(--ink); font-size: 15px; font-family: 'Cormorant Garamond', serif; font-style: normal; }
+.btn-reserve {
+  background: var(--ink); color: var(--cream); border: none;
+  padding: 11px 20px; font-size: 12.5px; letter-spacing: 1.2px; text-transform: uppercase;
+}
+.btn-reserve.selected { background: var(--rust); }
+
+/* BOOKING */
+.qm-booking { background: var(--cream-2); padding: 64px 20px 80px; }
+.qm-booking-inner { max-width: 640px; margin: 0 auto; }
+.qm-booking-summary { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 22px; border-bottom: 1px solid var(--line); margin-bottom: 26px; flex-wrap: wrap; gap: 10px; }
+.qm-booking-summary h2 { font-size: 24px; }
+.qm-booking-summary .qm-exp-tag { margin-top: 4px; }
+.qm-total { text-align: right; }
+.qm-total-label { font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--schist); }
+.qm-total-value { font-family: 'Cormorant Garamond', serif; font-size: 24px; }
+
+.qm-steps { display: flex; align-items: center; gap: 6px; margin-bottom: 32px; }
+.qm-step-item { display: flex; align-items: center; gap: 6px; flex: 1; }
+.qm-step-line { flex: 1; height: 1px; background: var(--line); }
+.qm-step-caption { font-size: 10.5px; text-align: center; margin-top: 4px; color: var(--schist); }
+.qm-step-cell { display: flex; flex-direction: column; align-items: center; flex: 0 0 auto; }
+
+.field { margin-bottom: 18px; }
+.field label { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 7px; color: var(--ink-soft); }
+.field input, .field select, .field textarea {
+  width: 100%; padding: 12px 14px; border: 1px solid var(--line); background: var(--cream);
+  font-family: 'Montserrat', sans-serif; font-size: 14.5px; color: var(--ink);
+}
+.field textarea { min-height: 84px; resize: vertical; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+
+.qm-nav-buttons { display: flex; justify-content: space-between; margin-top: 30px; gap: 12px; }
+.btn-back { background: transparent; border: 1px solid var(--ink); color: var(--ink); padding: 12px 20px; font-size: 12.5px; letter-spacing: 1px; text-transform: uppercase; }
+.btn-next { background: var(--ink); color: var(--cream); border: none; padding: 12px 24px; font-size: 12.5px; letter-spacing: 1px; text-transform: uppercase; }
+.btn-next:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.qm-review-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.qm-review-row span:first-child { color: var(--schist); }
+
+.qm-success { text-align: center; padding: 30px 0; }
+.qm-success .mark { width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: var(--cream); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 24px; }
+.qm-success h2 { font-size: 24px; margin-bottom: 10px; }
+.qm-success p { color: var(--ink-soft); font-size: 15px; max-width: 420px; margin: 0 auto; }
+
+.qm-footer { padding: 40px 20px; text-align: center; border-top: 1px solid var(--line); color: var(--schist); font-size: 13px; }
+.qm-footer .qm-wordmark { display: block; margin-bottom: 6px; color: var(--ink); }
+
+@media (min-width: 760px) {
+  .qm-hero { min-height: 88vh; padding: 60px 56px 72px; }
+  .qm-hero h1 { font-size: 60px; }
+  .qm-section { padding: 88px 40px; }
+  .qm-about-grid { grid-template-columns: 1.1fr 0.9fr; gap: 56px; }
+  .qm-exp-card { grid-template-columns: 60px 1.4fr 1fr; align-items: start; }
+  .qm-exp-card.no-photo { grid-template-columns: 60px 1fr; }
+  .qm-exp-card.no-photo .qm-exp-head { grid-column: 1 / 3; }
+  .qm-exp-head { grid-column: 1 / 3; }
+  .qm-exp-body { grid-column: 1 / 3; }
+  .qm-exp-card .photo-slot { grid-column: 3; grid-row: 1 / 3; }
+  .qm-booking { padding: 88px 40px 100px; }
+}
+      
+/* --- Página de experiências: acrescentos --- */
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #F2EDE3; }
+.qm-hero-bg { background-size: cover; background-position: center; }
+.qm-hero { min-height: 72vh; }
+a.btn-ghost { display: inline-block; text-decoration: none; }
+.qm-root a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.qm-root button:focus-visible, .qm-root a:focus-visible, .qm-root input:focus-visible, .qm-root select:focus-visible, .qm-root textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.qm-intro { margin-top: 14px; color: var(--schist); font-size: 15px; max-width: 62ch; }
+.qm-notice { margin-top: 22px; padding: 16px 18px; border-left: 3px solid var(--rust); background: rgba(107,15,26,0.05); display: flex; flex-direction: column; gap: 4px; font-size: 14.5px; color: var(--ink-soft); max-width: 70ch; }
+.qm-notice strong { color: var(--rust); font-weight: 600; }
+.qm-how { margin-top: 26px; }
+.qm-how-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--schist); margin-bottom: 12px; font-weight: 600; }
+.qm-how-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.qm-how-grid > div { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.qm-how-grid b { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; }
+.qm-how-grid p { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
+.qm-badge { display: inline-block; font-size: 10.5px; letter-spacing: 1.1px; text-transform: uppercase; font-weight: 600; padding: 4px 8px; border: 1px solid currentColor; }
+.qm-badge-instant { color: var(--pine); background: rgba(46,58,46,0.08); }
+.qm-badge-request { color: var(--gold); }
+.qm-badge-quote { color: var(--schist); }
+.qm-exp-times { margin: 8px 0 0; font-size: 13px; color: var(--schist); font-variant-numeric: tabular-nums; letter-spacing: 0.3px; }
+.qm-exp-body .qm-badge { margin-top: 2px; }
+.qm-booking-summary .qm-section-eyebrow { margin-bottom: 6px; }
+.qm-booking-summary .qm-badge { margin-top: 8px; }
+ol.qm-steps { list-style: none; padding: 0; margin: 0 0 32px; }
+.qm-muted { color: var(--ink-soft); font-size: 14px; }
+.qm-note { margin-top: 18px; }
+.qm-error { color: var(--rust); font-size: 13.5px; margin-top: 16px; }
+.qm-pay { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--ink); }
+.qm-pay h3 { font-size: 22px; }
+.qm-pay-methods { display: flex; gap: 10px; margin: 16px 0 18px; flex-wrap: wrap; }
+.qm-pay-btn { flex: 1 1 140px; padding: 12px 16px; background: var(--cream); border: 1px solid var(--line); font-size: 14px; font-weight: 600; letter-spacing: 0.5px; color: var(--ink); }
+.qm-pay-btn.active { border-color: var(--ink); background: var(--ink); color: var(--cream); }
+.qm-success .qm-success-note { margin-top: 12px; }
+.qm-ref { margin-top: 14px !important; font-variant-numeric: tabular-nums; }
+.qm-success .btn-next { margin-top: 24px; }
+.qm-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.qm-footer a { color: var(--schist); }
+.qm-about-copy, .qm-exp-body, .qm-exp-title-wrap { min-width: 0; }
+@media (max-width: 480px) { .field-row { grid-template-columns: 1fr; gap: 0; } .qm-hero h1 { font-size: 36px; } .qm-step-caption { font-size: 9.5px; } }
+@media (min-width: 760px) { .qm-how-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+#experiencias, #reservar, #sobre, #estadia { scroll-margin-top: 72px; }
+@media (max-width: 480px) { #experiencias, #reservar, #sobre, #estadia, .qm-stay-form-wrap { scroll-margin-top: 112px; } }
+.qm-wordmark { white-space: nowrap; }
+@media (max-width: 480px) { .qm-nav { padding: 12px 16px; } .qm-wordmark { font-size: 17px; } .qm-nav-right { gap: 8px; } .qm-lang-btn { padding: 4px 6px; } .qm-nav-cta { padding: 8px 12px; font-size: 11px; } }
+@media (max-width: 360px) { .qm-nav-cta { display: none; } }
+@media (min-width: 760px) { .qm-exp-card { grid-template-rows: auto 1fr; } .qm-exp-card .photo-slot { height: 240px; min-height: 0; align-self: start; } }
+@media (max-width: 759px) { .qm-exp-card .photo-slot { height: 220px; min-height: 0; } }
+.qm-manual ol { margin: 0 0 18px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: var(--ink-soft); font-size: 14.5px; }
+.qm-manual b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.qm-phone { font-size: 16px; letter-spacing: 0.5px; white-space: nowrap; }
+.qm-manual { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+a.qm-link-btn { display: inline-block; text-decoration: none; }
+.qm-root a.qm-link-btn { color: var(--cream); padding: 12px 24px; }
+
+/* --- Estadias na Quinta --- */
+.qm-nav-link { background: transparent; border: none; color: var(--ink); font-size: 12.5px; letter-spacing: 1.2px; text-transform: uppercase; padding: 10px 4px; font-weight: 600; }
+.qm-stay-list { margin-top: 30px; display: flex; flex-direction: column; }
+.qm-stay-card { display: grid; grid-template-columns: 1fr; gap: 20px; padding: 30px 0; border-top: 1px solid var(--line); }
+.qm-stay-card:last-child { border-bottom: 1px solid var(--line); }
+.qm-stay-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.qm-stay-photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; max-width: 100%; }
+.qm-stay-photo-empty { background: repeating-linear-gradient(135deg, var(--cream-2), var(--cream-2) 10px, #E6DCC4 10px, #E6DCC4 11px); border: 1.5px dashed #C9BB98; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; }
+.qm-stay-photo-empty span { font-size: 11.5px; color: var(--schist); letter-spacing: 0.4px; }
+.qm-stay-body { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.qm-stay-body .qm-exp-title-row, .qm-supp-card .qm-exp-title-row { width: 100%; }
+.qm-stay-body h3, .qm-supp-card h3 { font-size: 22px; }
+.qm-stay-price { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; color: var(--rust); white-space: nowrap; }
+.qm-stay-facts { margin: 14px 0 4px; display: grid; grid-template-columns: 1fr; gap: 6px; width: 100%; }
+.qm-stay-facts > div { display: grid; grid-template-columns: 96px 1fr; gap: 10px; font-size: 14px; }
+.qm-stay-facts dt { color: var(--schist); font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; padding-top: 2px; }
+.qm-stay-facts dd { margin: 0; color: var(--ink); }
+.qm-stay-features { margin: 10px 0 0; padding-left: 18px; color: var(--ink-soft); font-size: 14px; display: flex; flex-direction: column; gap: 3px; }
+.qm-stay-note { margin: 12px 0 4px; font-size: 13.5px; color: var(--ink-soft); border-left: 2px solid var(--gold); padding-left: 12px; font-style: italic; }
+.qm-stay-body .btn-reserve, .qm-supp-card .btn-reserve { margin-top: 16px; }
+.qm-stay-prices-note { margin-top: 18px; font-size: 13px; color: var(--schist); max-width: 70ch; }
+.qm-discreet { font-size: 12.5px; font-style: italic; margin-top: 8px; }
+.qm-supp { margin-top: 56px; }
+.qm-supp-title { font-size: 26px; }
+.qm-supp-grid { margin-top: 22px; display: grid; grid-template-columns: 1fr; gap: 18px; }
+.qm-supp-card { border: 1px solid var(--line); padding: 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; background: rgba(199,181,158,0.12); min-width: 0; }
+.qm-supp-label { font-size: 10.5px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--gold); font-weight: 600; }
+.qm-supp-includes { margin-top: 10px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--schist); }
+.qm-supp-rules { margin: 12px 0 0; padding: 0; list-style: none; font-size: 12.5px; color: var(--schist); display: flex; flex-direction: column; gap: 2px; }
+.qm-supp-rules li::before { content: "· "; }
+.qm-supp-card .btn-reserve { margin-top: auto; }
+.qm-supp-card ul + .btn-reserve { margin-top: 18px; }
+.qm-stay-form-wrap { margin-top: 56px; background: var(--cream-2); padding: 40px 20px; scroll-margin-top: 72px; }
+.qm-stay-form { max-width: 640px; margin: 0 auto; }
+.qm-stay-form h2 { margin-bottom: 24px; }
+.qm-stay-form-wrap .qm-success { max-width: 640px; margin: 0 auto; }
+.qm-opt { font-weight: 400; color: var(--schist); }
+.qm-nights { margin: -8px 0 16px; font-variant-numeric: tabular-nums; }
+.qm-consent { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: 13.5px; color: var(--ink-soft); margin-top: 8px; cursor: pointer; }
+.qm-consent input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--ink); }
+@media (min-width: 760px) {
+  .qm-stay-card { grid-template-columns: 0.95fr 1.05fr; gap: 36px; align-items: start; }
+  .qm-stay-photos { grid-template-columns: 1fr; }
+  .qm-stay-photo { aspect-ratio: 3 / 2; }
+  .qm-supp-grid { grid-template-columns: 1fr 1fr; }
+  .qm-stay-form-wrap { padding: 56px 40px; }
+}
+@media (max-width: 480px) { .qm-nav-link { font-size: 11px; padding: 8px 2px; letter-spacing: 0.8px; } }
+
+@media (max-width: 480px) {
+  .qm-nav { flex-wrap: wrap; row-gap: 8px; }
+  .qm-nav-right { width: 100%; justify-content: space-between; }
+}
+.qm-photo-empty { display: flex; align-items: center; justify-content: center; }
+.qm-photo-empty span { font-size: 12px; color: var(--schist); letter-spacing: 0.4px; }
+@media (min-width: 760px) { .qm-exp-card .qm-photo-empty { height: 240px; } }
+@media (max-width: 759px) { .qm-exp-card .qm-photo-empty { height: 220px; } }
+.qm-exp-kids { margin: 4px 0 0; font-size: 12.5px; color: var(--schist); }
+.qm-ages { margin: 4px 0 8px; }
+.qm-ages-title { font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--schist); margin-bottom: 10px; font-weight: 600; }
+.qm-ages-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0 14px; }
+.qm-stay-info { margin: 22px 0 0; padding: 14px 18px; list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--ink-soft); background: rgba(199,181,158,0.18); max-width: 70ch; }
+.qm-phone-row { display: grid; grid-template-columns: 96px 1fr; gap: 8px; }
+.qm-phone-row .qm-dial { padding-left: 10px; padding-right: 6px; }
+.qm-location { margin-top: 56px; display: grid; grid-template-columns: 1fr; gap: 22px; align-items: start; }
+.qm-location-text { min-width: 0; }
+.qm-location-address { margin: 14px 0 2px; font-size: 14.5px; color: var(--ink); font-weight: 500; }
+.qm-location-coords { margin: 0; font-size: 12.5px; color: var(--schist); font-variant-numeric: tabular-nums; user-select: all; }
+.qm-location-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.qm-root a.qm-link-btn-outline { display: inline-block; text-decoration: none; color: var(--ink); padding: 12px 20px; }
+.qm-map-wrap { position: relative; width: 100%; max-width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--line); background: var(--cream-2); overflow: hidden; }
+.qm-map { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; display: block; }
+.qm-map-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; text-align: center; padding: 16px; color: var(--schist); text-decoration: none; font-size: 13.5px; background: repeating-linear-gradient(135deg, var(--cream-2), var(--cream-2) 10px, #D3C4AB 10px, #D3C4AB 11px); }
+.qm-map-fallback svg { color: var(--rust); }
+.qm-map-fallback-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; color: var(--ink); }
+@media (min-width: 760px) { .qm-location { grid-template-columns: 1fr 1.1fr; gap: 36px; } }
+.qm-policy { margin-top: 18px; max-width: 70ch; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; }
+.qm-policy summary { cursor: pointer; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--schist); font-weight: 600; }
+.qm-policy ul { margin: 12px 0 2px; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--ink-soft); }
+.qm-policy-short { margin-top: 10px; font-size: 13px; }
+.qm-season-hint { font-size: 12.5px; margin: 6px 0 0; }
+.qm-error-inline { color: var(--rust); font-size: 12.5px; margin: 6px 0 0; }
+.qm-pkg-table { margin-top: 12px; border-collapse: collapse; font-size: 13.5px; width: 100%; max-width: 420px; }
+.qm-pkg-table th, .qm-pkg-table td { padding: 5px 8px 5px 0; text-align: left; border-bottom: 1px solid var(--line); }
+.qm-pkg-table thead th { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--schist); font-weight: 600; }
+.qm-pkg-table tbody th { font-weight: 600; color: var(--ink); }
+.qm-pkg-table td { color: var(--rust); font-weight: 600; white-space: nowrap; }
+.qm-pkg-note { font-size: 12.5px; color: var(--schist); margin: 6px 0 0; }
+.qm-footer-legal { display: block; margin-top: 8px; font-size: 12px; }
+.qm-stay-photos > :first-child:nth-last-child(3) { grid-column: 1 / -1; }
